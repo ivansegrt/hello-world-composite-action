@@ -2,9 +2,9 @@ name: 'Hello World'
 description: 'Greet someone'
 inputs:
   who-to-greet: # id of input
-  description: 'Greet'
-  required: true
-  default: 'World'
+    description: 'Greet'
+    required: true
+    default: 'World'
 
 runs:
   using: 'composite'
